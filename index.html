@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Haven</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="hero">
+
+  <!-- Background Video -->
+  <video class="bg-video" autoplay muted loop playsinline poster="coffee-poster.jpg">
+    <source src="coffee-pour.mp4" type="video/mp4" />
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Dark Overlay -->
+  <div class="overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+  <div class="logo">Coffee Haven</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="menu.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+ 
+
+    <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  </nav>
+
+  <!-- Hero Content -->
+  <div class="hero-content">
+    <div class="steam">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <h2>Freshly Poured Perfection</h2>
+    <p>Watch the magic. Taste the warmth.</p>
+    <button id="coffeeBtn">Pour Coffee ☕</button>
+  </div>
+
+</header>
+
+<div class="steam-container">
+  <span class="steam"></span>
+  <span class="steam"></span>
+  <span class="steam"></span>
+</div>
+
+
+  <div class="steam">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+  <section class="info">
+    <h3>Why Our Coffee?</h3>
+    <p>
+      We source premium beans and roast them to perfection.
+      Every cup tells a story of warmth and passion.
+    </p>
+  </section>
+
+  <script src="script.js"></script>
+ 
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  });
+</script>
+</body>
+</html>
